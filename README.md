@@ -60,4 +60,4 @@ Python, pandas, scikit-learn, matplotlib y seaborn.
 
 ---
 
-Desarrollado en el marco de la Maestría en Ciencia de Datos e IA, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires (2025).
+Desarrollado en el marco de Data Mining, a cargo de Roberto Abalde, Maestría en Ciencia de Datos e IA, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires (2025).
