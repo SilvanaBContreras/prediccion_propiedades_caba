@@ -1,6 +1,6 @@
 # Predicción de precios de propiedades en CABA
 
-Predicción del precio de venta de casas, departamentos y cocheras en la Ciudad de Buenos Aires, desarrollada para una competencia en Kaggle a partir de avisos de Properati, una base de referencia del mercado inmobiliario argentino. Los avisos requirieron una depuración a fondo antes de modelar: coordenadas invertidas, superficies mal cargadas, precios en distintas monedas y barrios faltantes o mal asignados. El modelo final obtuvo el décimo puesto entre 80 participantes.
+Predicción del precio de venta de casas, departamentos y cocheras en la Ciudad de Buenos Aires, desarrollada para una competencia en Kaggle a partir de avisos de Properati, una base de referencia del mercado inmobiliario argentino. Los avisos requirieron una depuración a fondo antes de modelar: coordenadas invertidas, superficies mal cargadas, precios en distintas monedas y barrios faltantes o mal asignados. El modelo final obtuvo el noveno puesto entre 80 participantes.
 
 ## Datos
 
